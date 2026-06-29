@@ -4,7 +4,7 @@ Submitted by: **Mohammed Esmael**
 
 This web app: **A StumbleUpon-style discovery app that surfaces a random character from across the *Rick and Morty* multiverse on every click. Each result shows the character's portrait plus four attributes — species, status, gender, and origin. Any attribute can be clicked to add it to a Ban List, and banned attributes are filtered out of all future results. A running history of everyone you've seen this session is kept on the left.**
 
-Time spent: **5** hours spent in total
+Time spent: **5.5** hours spent in total
 
 ## Required Features
 
@@ -50,12 +50,16 @@ Here's a walkthrough of implemented required features:
 
 <!-- Replace this with your own GIF link! Record with Kap (Mac) or LICEcap, then drag the .gif into your repo and paste its path above. -->
 
-GIF created with ...
+GIF created with Loom
 
-<!-- Recommended tools:
-[Kap](https://getkap.co/) for macOS
-[ScreenToGif](https://www.screentogif.com/) for Windows
-[peek](https://github.com/phw/peek) for Linux. -->
+<div>
+    <a href="https://www.loom.com/share/6d243e9a3070476e998f58f647427062">
+      <p>veni-vici - 28 June 2026 - Watch Video</p>
+    </a>
+    <a href="https://www.loom.com/share/6d243e9a3070476e998f58f647427062">
+      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/6d243e9a3070476e998f58f647427062-809944fb2a3b26a4-full-play.gif#t=0.1">
+    </a>
+  </div>
 
 ## Notes
 
